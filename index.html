@@ -1,10 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mustafa Yavuz | WPL1</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<h1>Mini-website</h1>
+<a class="skip-link" href="#inhoud">Naar de inhoud</a>
+<header class="site-header">
+    <div class="container header-content">
+        <a class="wordmark" href="index.html">Mustafa Yavuz</a>
+        <nav aria-label="Hoofdnavigatie">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="werkveldbezoek.html">Werkveldbezoek</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="inhoud" class="container">
+    <section class="intro home-intro">
+        <div>
+            <p class="eyebrow">Werkplekleren 1</p>
+            <h1>Mustafa<br>Yavuz</h1>
+            <p class="intro-text">Op deze mini-website verzamel ik mijn verslag van het werkveldbezoek en mijn werk voor WPL1.</p>
+        </div>
+        <div class="monogram" aria-hidden="true">MY</div>
+    </section>
+
+    <div class="page-grid">
+        <a class="page-card" href="werkveldbezoek.html">
+            <h2>Werkveldbezoek</h2>
+            <p>Mijn verslag en reflectie op het bezoek.</p>
+            <span class="card-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="page-card" href="portfolio.html">
+            <h2>Portfolio</h2>
+            <p>Mijn projecten en wat ik ervan leer.</p>
+            <span class="card-arrow" aria-hidden="true">&rarr;</span>
+        </a>
+    </div>
+</main>
+
+<footer class="site-footer container">
+    <p>Mustafa Yavuz <span aria-hidden="true">&middot;</span> WPL1</p>
+</footer>
 </body>
 </html>
